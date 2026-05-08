@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/employees__temp/static/css/main.cce5d097.css",
+    "main.js": "/employees__temp/static/js/main.b2b10398.js",
+    "index.html": "/employees__temp/index.html",
+    "main.cce5d097.css.map": "/employees__temp/static/css/main.cce5d097.css.map",
+    "main.b2b10398.js.map": "/employees__temp/static/js/main.b2b10398.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cce5d097.css",
+    "static/js/main.b2b10398.js"
+  ]
+}
