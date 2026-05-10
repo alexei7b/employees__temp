@@ -8,9 +8,11 @@ class SearchPanel extends Component {
             term: ''
         }
     }
-    onSearchUpdate = (e) => {
+    onInputSearch = (e) => {
         const term = e.target.value;
+
         this.setState({ term })
+
         this.props.onSearchChange(term)
     }
     render() {
@@ -20,7 +22,7 @@ class SearchPanel extends Component {
                 className="form-control search-input"
                 placeholder="Find an employee"
                 value={this.state.term}
-                onChange={this.onSearchUpdate} />
+                onChange={this.onInputSearch} />
         );
     }
 }

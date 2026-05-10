@@ -16,7 +16,8 @@ class App extends Component {
       data: [
         { name: 'Alex C', salary: 800, increase: false, rise: true, id: 1 },
         { name: 'Leona M', salary: 1800, increase: false, rise: false, id: 2 },
-        { name: 'Jhon S', salary: 2800, increase: true, rise: false, id: 3 }
+        { name: 'Jhon S', salary: 2800, increase: true, rise: false, id: 3 },
+        { name: 'Mark K', salary: 3200, increase: false, rise: false, id: 4 }
       ],
       searchTerm: '',
       filter: 'all'
@@ -66,7 +67,7 @@ class App extends Component {
     }
 
     return employees.filter(emp => {
-      return emp.name.indexOf(searchTerm) > -1
+      return emp.name.toLowerCase().indexOf(searchTerm.toLowerCase()) > -1
     })
   }
 
@@ -96,8 +97,7 @@ class App extends Component {
     const increased = data.filter(item => item.increase).length;
 
     const visibleDate = this.filterEmployees(this.searchEmployees(data, searchTerm), filter)
-    console.log(data)
-    console.log(visibleDate)
+
     return (
       <div className="app">
         <AppInfo
@@ -107,7 +107,7 @@ class App extends Component {
 
         <div className="search-panel">
           <SearchPanel
-            onSearchChange={this.handlerUpdateSearch}
+            onSearchChange={this.handleUpdateSearch}
           />
           <AppFilter
             filter={filter}
